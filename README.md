@@ -4,6 +4,8 @@
 
 HALO is a temperature-controlled smart lunch system. Warm stays warm, cold stays cold, and lunch finally keeps up with your day. This repository is the marketing landing page for the concept — a single, fast, dependency-free page.
 
+### ▶ [Visit the live site](https://joon-ov.github.io/HALO/)
+
 <p align="center">
   <img src="docs/preview-desktop.webp" alt="HALO landing page on desktop" width="72%">
   <img src="docs/preview-mobile.webp" alt="HALO landing page on mobile" width="22%">
@@ -57,7 +59,7 @@ Source photography and design exports are intentionally kept out of the reposito
 
 ## Deploy
 
-Static hosting is enough. For GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
+Static hosting is enough. The page is live on GitHub Pages at <https://joon-ov.github.io/HALO/> (Settings → Pages → Deploy from a branch → `main` / root).
 
 ## License
 
