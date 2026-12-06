@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b08">
+  <meta name="description" content="HALO is a temperature-controlled smart lunch system. Warm stays warm, cold stays cold, and lunch finally keeps up with your day.">
+  <meta property="og:title" content="HALO — Your lunch, still perfect.">
+  <meta property="og:description" content="A temperature-controlled smart lunch system. Hold any temperature for hours, from first coffee to last bite.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/lunchbox-1600.webp">
+  <title>HALO — Your lunch, still perfect.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/lunchbox-1600.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="HALO — home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="16" cy="16" r="4.2" fill="currentColor"/>
+        <circle cx="26.5" cy="8.5" r="2.2" fill="#d9ff5a"/>
+        <path d="M3.4 22.4a12.5 12.5 0 0 0 7.2 6.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-word">HALO</span>
+      <span class="brand-reg">®</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#system">System</a>
+      <a href="#climate">Climate</a>
+      <a href="#app">App</a>
+      <a href="#details">Details</a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="nav-status"><i aria-hidden="true"></i> In development</span>
+      <a class="btn btn-small" href="#reserve">Reserve <span class="arrow" aria-hidden="true">↗</span></a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#system" style="--i:0"><span>01</span>System</a>
+      <a href="#climate" style="--i:1"><span>02</span>Climate</a>
+      <a href="#app" style="--i:2"><span>03</span>App</a>
+      <a href="#details" style="--i:3"><span>04</span>Details</a>
+      <a href="#reserve" style="--i:4"><span>05</span>Reserve</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>HALO ONE<br><span>Early access / Spring 2027</span></p>
+      <a href="mailto:hello@halo.example">hello@halo.example</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-lines"></div>
+        <div class="hero-glow"></div>
+        <span class="hero-ghost">HALO</span>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Smart lunch system — 01</p>
+          <h1 class="hero-title">
+            <span class="line"><span>Your lunch,</span></span>
+            <span class="line"><span><em>still</em> perfect.</span></span>
+          </h1>
+          <p class="lede hero-lede">HALO holds every course at its ideal temperature — warm where it should be, cool where it counts. From first coffee to last bite, lunch finally keeps up with you.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reserve">Reserve yours — $149 <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="link-arrow" href="#system">Explore the system <span aria-hidden="true">↓</span></a>
+          </div>
+
+          <dl class="hero-specs">
+            <div><dt>Warm hold</dt><dd>8 hrs</dd></div>
+            <div><dt>Cold hold</dt><dd>12 hrs</dd></div>
+            <div><dt>Modular trays</dt><dd>6</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-stage" id="hero-stage" aria-label="HALO One smart lunch box">
+          <div class="stage-aura" aria-hidden="true"></div>
+          <div class="stage-ring ring-a" aria-hidden="true"></div>
+          <div class="stage-ring ring-b" aria-hidden="true"></div>
+          <div class="stage-ring ring-dashed" aria-hidden="true"></div>
+          <div class="orbit orbit-a" aria-hidden="true"><i></i></div>
+          <div class="orbit orbit-b" aria-hidden="true"><i></i></div>
+          <div class="stage-cross cross-a" aria-hidden="true"></div>
+          <div class="stage-cross cross-b" aria-hidden="true"></div>
+          <div class="stage-floor" aria-hidden="true"></div>
+
+          <div class="product-float" id="product-float">
+            <picture>
+              <source type="image/webp" srcset="assets/img/lunchbox-480.webp 480w, assets/img/lunchbox-900.webp 900w, assets/img/lunchbox-1600.webp 1600w" sizes="(max-width: 900px) 88vw, 46vw">
+              <img class="hero-product" src="assets/img/lunchbox-1600.webp" width="1600" height="1349" alt="The ivory HALO One smart lunch box, closed, with a smooth domed lid." fetchpriority="high" decoding="async">
+            </picture>
+          </div>
+
+          <div class="chip chip-temp" aria-hidden="true">
+            <div class="chip-head"><span>CORE TEMP</span><i></i></div>
+            <div class="chip-value">58<span>°C</span></div>
+            <div class="chip-bars"><b style="--h:38%"></b><b style="--h:52%"></b><b style="--h:44%"></b><b style="--h:66%"></b><b style="--h:58%"></b><b style="--h:72%"></b><b style="--h:64%"></b><b style="--h:70%"></b></div>
+          </div>
+          <div class="chip chip-app" aria-hidden="true">
+            <span class="chip-dot"></span>
+            <div><strong>App linked</strong><span>HALO / 06:42 left</span></div>
+          </div>
+          <div class="chip chip-seal" aria-hidden="true">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>AeroSeal locked</span>
+          </div>
+
+          <p class="stage-caption">Fig. 01 — HALO One / Ivory</p>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <a class="scroll-cue" href="#system"><span class="scroll-line" aria-hidden="true"></span> Scroll to explore</a>
+        <p class="hero-foot-note">Designed to hold the moment</p>
+        <p class="hero-foot-coord">San Francisco<br>37.7749° N</p>
+      </div>
+    </section>
+
+    <!-- RIBBON -->
+    <div class="ribbon" aria-label="HALO features">
+      <div class="ribbon-track">
+        <div class="ribbon-group">
+          <span class="ribbon-item">8 hrs warm hold</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">12 hrs cold hold</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">Six modular trays</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">One-turn AeroSeal</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">App-connected</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">USB-C · 10,000 mAh</span><span class="ribbon-star" aria-hidden="true">✦</span>
+          <span class="ribbon-item">Dishwasher-safe trays</span><span class="ribbon-star" aria-hidden="true">✦</span>
+        </div>
+        <div class="ribbon-group" aria-hidden="true">
+          <span class="ribbon-item">8 hrs warm hold</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">12 hrs cold hold</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">Six modular trays</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">One-turn AeroSeal</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">App-connected</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">USB-C · 10,000 mAh</span><span class="ribbon-star">✦</span>
+          <span class="ribbon-item">Dishwasher-safe trays</span><span class="ribbon-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTRO / MANIFESTO SHORT -->
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="wrap intro-grid">
+        <div class="intro-aside" data-reveal>
+          <p class="eyebrow">The premise</p>
+          <span class="intro-index">01</span>
+        </div>
+        <div>
+          <h2 class="intro-title" id="intro-title" data-reveal>Lunch should taste like <em>you meant it.</em></h2>
+          <div class="intro-copy" data-reveal>
+            <p>Most lunch boxes just carry food. HALO keeps it in its moment — the crunch of a fresh salad, the heat of a stew at 1pm, the cold of a protein shake after the gym.</p>
+            <p>It is one object, designed around a very human need: a real pause in the middle of a full day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SYSTEM -->
+    <section class="section system" id="system" aria-labelledby="system-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span> 02 / The system</p>
+            <h2 id="system-title" data-reveal>Three parts. One <em>unbroken</em> lunch.</h2>
+          </div>
+          <p class="section-intro" data-reveal>HALO is engineered as one continuous ritual — a thermal core, a set of nesting trays, and a lid that seals the whole day in.</p>
+        </div>
+
+        <div class="system-grid">
+          <div class="system-visual" data-reveal>
+            <div class="system-gridlines" aria-hidden="true"></div>
+            <span class="system-big-index" id="system-big-index" aria-hidden="true">01</span>
+
+            <img class="system-img is-active" data-image="0" src="assets/img/lunchbox-900.webp" srcset="assets/img/lunchbox-480.webp 480w, assets/img/lunchbox-900.webp 900w, assets/img/lunchbox-1600.webp 1600w" sizes="(max-width: 900px) 90vw, 46vw" width="1600" height="1349" alt="The closed HALO One smart lunch box in ivory." loading="lazy" decoding="async">
+            <img class="system-img" data-image="1" src="assets/img/open-lid-900.webp" srcset="assets/img/open-lid-480.webp 480w, assets/img/open-lid-900.webp 900w, assets/img/open-lid-1600.webp 1600w" sizes="(max-width: 900px) 90vw, 46vw" width="1600" height="1349" alt="The HALO One open, revealing its modular food trays." loading="lazy" decoding="async">
+            <img class="system-img" data-image="2" src="assets/img/lid-900.webp" srcset="assets/img/lid-480.webp 480w, assets/img/lid-900.webp 900w, assets/img/lid-1600.webp 1600w" sizes="(max-width: 900px) 90vw, 46vw" width="1600" height="1349" alt="The HALO One AeroSeal lid viewed from above." loading="lazy" decoding="async">
+
+            <div class="system-meta">
+              <span class="system-caption" id="system-caption">ClimateCore / Sealed</span>
+              <span class="system-fig">Fig. 0<span id="system-fig">1</span></span>
+            </div>
+            <div class="system-badge" id="system-badge">
+              <span>58°C</span>
+              <small>Holding</small>
+            </div>
+          </div>
+
+          <div class="system-list" data-reveal>
+            <article class="system-item is-active">
+              <h3>
+                <button class="system-toggle" type="button" aria-expanded="true" aria-controls="system-panel-0" data-system="0">
+                  <span class="system-num">01</span>
+                  <span class="system-name">ClimateCore</span>
+                  <span class="system-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="system-panel" id="system-panel-0" role="region" aria-label="ClimateCore">
+                <div class="system-panel-inner">
+                  <p class="system-lead">Dual heat and chill, held quietly.</p>
+                  <p>A low-draw thermal engine warms to 70°C or chills to 4°C, then holds steady for hours. No microwave. No ice packs. No midday compromise.</p>
+                  <ul class="system-stats">
+                    <li><strong>4–70°C</strong><span>Range</span></li>
+                    <li><strong>8–12 hrs</strong><span>Hold</span></li>
+                    <li><strong>USB-C</strong><span>20W</span></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="system-item">
+              <h3>
+                <button class="system-toggle" type="button" aria-expanded="false" aria-controls="system-panel-1" data-system="1">
+                  <span class="system-num">02</span>
+                  <span class="system-name">FlexTrays</span>
+                  <span class="system-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="system-panel" id="system-panel-1" role="region" aria-label="FlexTrays">
+                <div class="system-panel-inner">
+                  <p class="system-lead">Six ways to build a better lunch.</p>
+                  <p>Nesting, snap-in compartments keep textures apart until you're ready. Lift one out, share one, or run all six — it's your table, wherever you are.</p>
+                  <ul class="system-stats">
+                    <li><strong>6</strong><span>Trays</span></li>
+                    <li><strong>1.8 L</strong><span>Capacity</span></li>
+                    <li><strong>Top rack</strong><span>Dishwasher</span></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="system-item">
+              <h3>
+                <button class="system-toggle" type="button" aria-expanded="false" aria-controls="system-panel-2" data-system="2">
+                  <span class="system-num">03</span>
+                  <span class="system-name">AeroSeal</span>
+                  <span class="system-plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="system-panel" id="system-panel-2" role="region" aria-label="AeroSeal">
+                <div class="system-panel-inner">
+                  <p class="system-lead">A seal you can hear.</p>
+                  <p>A quarter-turn pressure lid locks with a satisfying click, keeping aromas in, leaks out, and everything exactly where you left it.</p>
+                  <ul class="system-stats">
+                    <li><strong>360°</strong><span>Seal</span></li>
+                    <li><strong>Leakproof</strong><span>Upside down</span></li>
+                    <li><strong>One-turn</strong><span>Lock</span></li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <p class="system-foot">Precision thermal control, without a single button on the box.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIMATE -->
+    <section class="climate" id="climate" aria-labelledby="climate-title">
+      <div class="climate-orbit" aria-hidden="true"></div>
+      <div class="wrap climate-grid">
+        <div class="climate-copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow-line dark" aria-hidden="true"></span> 03 / Climate</p>
+          <h2 id="climate-title" data-reveal>Set it.<br><em>Forget it.</em></h2>
+          <p class="climate-lede" data-reveal>Choose a temperature before you leave. HALO holds it — through the commute, the meetings, the long way home.</p>
+          <p class="climate-body" data-reveal>Your soup stays soup. Your salad stays salad. Precision within ±1.5°C, maintained by the ClimateCore and visible in the app.</p>
+
+          <div class="presets" role="group" aria-label="Choose a temperature preset" data-reveal>
+            <button class="preset" type="button" data-temp="4" data-label="Chilled" data-state="Crisp and cold" data-hold="11h 48m" data-battery="86" data-accent="#31523b" data-mode="COLD" aria-pressed="false">
+              <span class="preset-temp">4°</span><span class="preset-label">Chilled</span>
+            </button>
+            <button class="preset" type="button" data-temp="12" data-label="Fresh" data-state="Cool and crisp" data-hold="10h 12m" data-battery="84" data-accent="#3c5a3c" data-mode="FRESH" aria-pressed="false">
+              <span class="preset-temp">12°</span><span class="preset-label">Fresh</span>
+            </button>
+            <button class="preset is-active" type="button" data-temp="58" data-label="Warm" data-state="Perfectly warm" data-hold="6h 42m" data-battery="82" data-accent="#c4572a" data-mode="WARM" aria-pressed="true">
+              <span class="preset-temp">58°</span><span class="preset-label">Warm</span>
+            </button>
+            <button class="preset" type="button" data-temp="70" data-label="Hot" data-state="Ready to serve" data-hold="5h 24m" data-battery="79" data-accent="#b4471f" data-mode="HOT" aria-pressed="false">
+              <span class="preset-temp">70°</span><span class="preset-label">Hot</span>
+            </button>
+          </div>
+
+          <p class="climate-note" data-reveal><span class="climate-note-dot" aria-hidden="true"></span> ClimateCore maintains ±1.5°C. No microwave required.</p>
+        </div>
+
+        <div class="climate-visual" data-reveal>
+          <div class="dial" id="dial" style="--sweep: 217deg; --angle: 67deg; --dial-accent: #c4572a;">
+            <div class="dial-ticks" aria-hidden="true"></div>
+            <div class="dial-progress" aria-hidden="true"></div>
+            <div class="dial-inner">
+              <p class="dial-kicker" id="dialMode">HOLDING WARM</p>
+              <div class="dial-temp"><span id="dialTemp">58</span><sup>°C</sup></div>
+              <p class="dial-state" id="dialState">Perfectly warm</p>
+              <div class="dial-scale" aria-hidden="true"><span>COLD</span><span>HOT</span></div>
+            </div>
+            <div class="dial-marker" aria-hidden="true"></div>
+          </div>
+
+          <div class="dial-readouts">
+            <div><span>Hold time</span><strong id="dialHold">06:42</strong><small>remaining</small></div>
+            <div><span>Battery</span><strong id="dialBattery">82<sup>%</sup></strong><small>10,000 mAh</small></div>
+            <div><span>AeroSeal</span><strong class="dial-lock"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3.2 3L13 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Locked</strong><small>360° seal</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APP -->
+    <section class="section app" id="app" aria-labelledby="app-title">
+      <div class="app-glow" aria-hidden="true"></div>
+      <div class="wrap app-grid">
+        <div class="app-copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span> 04 / The app</p>
+          <h2 id="app-title" data-reveal>Lunch, with a <em>live feed.</em></h2>
+          <p class="app-lede" data-reveal>Pair HALO once and see exactly what your lunch is doing — temperature, freshness, battery, seal. Preheat from the train. Get a nudge before the good window closes.</p>
+
+          <ul class="app-features">
+            <li data-reveal><span class="app-num">01</span><div><h3>Remote preheat</h3><p>Start warming 20 minutes before you arrive. Walk in to lunch, not a wait.</p></div></li>
+            <li data-reveal><span class="app-num">02</span><div><h3>Freshness clock</h3><p>A countdown tuned to what's actually inside, not a generic timer.</p></div></li>
+            <li data-reveal><span class="app-num">03</span><div><h3>Compartment map</h3><p>Know what's where without opening the lid. Label, time, and temperature.</p></div></li>
+            <li data-reveal><span class="app-num">04</span><div><h3>Quiet alerts</h3><p>Battery, seal, and temperature — only when it genuinely matters.</p></div></li>
+          </ul>
+
+          <p class="app-note" data-reveal>iOS 17+ · Android 14+ · Bluetooth LE + Wi-Fi</p>
+        </div>
+
+        <div class="app-visual" data-reveal>
+          <div class="app-aura" aria-hidden="true"></div>
+          <div class="phone">
+            <div class="phone-shell">
+              <span class="phone-notch" aria-hidden="true"></span>
+              <div class="phone-screen">
+                <div class="app-status"><span>9:41</span><span class="status-icons" aria-hidden="true"><i></i><i></i><b></b></span></div>
+                <div class="app-head"><span class="app-brand">HALO</span><span class="app-live"><i></i>Live</span></div>
+
+                <div class="app-hero-card">
+                  <div class="app-ring" aria-hidden="true">
+                    <svg viewBox="0 0 120 120">
+                      <circle cx="60" cy="60" r="52" class="ring-track"/>
+                      <circle cx="60" cy="60" r="52" class="ring-value"/>
+                    </svg>
+                    <span>58°</span>
+                  </div>
+                  <div class="app-hero-copy">
+                    <span class="app-label">Current temp</span>
+                    <strong>Holding warm</strong>
+                    <span class="app-sub"><i aria-hidden="true"></i> 06:42 remaining</span>
+                  </div>
+                </div>
+
+                <div class="app-mini-stats">
+                  <div><span>Battery</span><strong>82%</strong><i class="app-bar" style="--w:82%"></i></div>
+                  <div><span>Seal</span><strong>Locked</strong><i class="app-bar is-full" style="--w:100%"></i></div>
+                </div>
+
+                <div class="app-compartments">
+                  <p class="app-section-label">Inside <span>3 of 6</span></p>
+                  <div class="app-row"><span class="app-dot cold"></span><div><strong>01 · Greens</strong><small>Chilled · 4°C</small></div><span class="app-row-state">Crisp</span></div>
+                  <div class="app-row"><span class="app-dot hot"></span><div><strong>02 · Grains</strong><small>Warm · 58°C</small></div><span class="app-row-state">Ready</span></div>
+                  <div class="app-row"><span class="app-dot hot"></span><div><strong>03 · Protein</strong><small>Warm · 58°C</small></div><span class="app-row-state">Ready</span></div>
+                </div>
+
+                <button class="app-cta" type="button" tabindex="-1">Preheat at 12:30 <span aria-hidden="true">→</span></button>
+                <div class="app-home" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-seal" aria-hidden="true">
+            <span class="float-check"><svg viewBox="0 0 16 16"><path d="m3 8.5 3.2 3L13 4.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>Seal locked</strong><small>AeroSeal is holding</small></div>
+          </div>
+          <div class="float-card float-temp" aria-hidden="true">
+            <span class="float-flag">12:30</span>
+            <div><strong>Preheat scheduled</strong><small>Walk in to warm</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <section class="section moments" id="moments" aria-labelledby="moments-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span> 05 / The in-between</p>
+            <h2 id="moments-title" data-reveal>Built for the hours <em>between.</em></h2>
+          </div>
+          <p class="section-intro" data-reveal>Between the desk and the gym. The 9am call and the 9pm drive. HALO is made for the days that don't stop for lunch.</p>
+        </div>
+
+        <div class="moments-grid">
+          <article class="moment-card moment-desk" data-reveal>
+            <div class="moment-ornament desk-ornament" aria-hidden="true">
+              <div class="desk-orbit"></div>
+              <span class="desk-time">09:00 <i>→</i> 18:00</span>
+            </div>
+            <div class="moment-copy">
+              <span class="moment-tag">For the desk day</span>
+              <h3>A warm lunch after back-to-back calls.</h3>
+              <p>No kitchen. No queue. No cold leftovers. Just the meal you packed, still exactly as you made it.</p>
+            </div>
+            <span class="moment-arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="moment-card moment-training" data-reveal>
+            <div class="moment-ornament bars-ornament" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="moment-copy">
+              <span class="moment-tag">For the training day</span>
+              <h3>Cold shake. Warm meal. Same box.</h3>
+              <p>Dual zones keep the post-session protein chilled and dinner ready at the same time.</p>
+            </div>
+            <span class="moment-arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="moment-card moment-road" data-reveal>
+            <div class="moment-ornament road-ornament" aria-hidden="true">
+              <span class="road-line"></span><i class="road-dot"></i><span class="road-label">USB-C / 12V</span>
+            </div>
+            <div class="moment-copy">
+              <span class="moment-tag">For the road</span>
+              <h3>Miles from the nearest microwave.</h3>
+              <p>Plug into the car and keep dinner at temperature through the last mile.</p>
+            </div>
+            <span class="moment-arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="moment-card moment-prep" data-reveal>
+            <div class="moment-ornament prep-ornament" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="moment-copy">
+              <span class="moment-tag">For the Sunday</span>
+              <h3>One hour of prep. Six days handled.</h3>
+              <p>Portion, stack, and set the week's temperatures in one go. Sunday-you is about to look very organized.</p>
+            </div>
+            <span class="moment-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+
+        <p class="moments-foot" data-reveal>One box. <em>Every appetite.</em></p>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="section details" id="details" aria-labelledby="details-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow-line" aria-hidden="true"></span> 06 / The details</p>
+            <h2 id="details-title" data-reveal>Everything, <em>down to the seal.</em></h2>
+          </div>
+          <p class="section-intro" data-reveal>Measured, tested, and quietly over-engineered. The numbers behind the ritual.</p>
+        </div>
+
+        <div class="details-grid">
+          <div class="details-visual" data-reveal>
+            <img src="assets/img/lid-900.webp" srcset="assets/img/lid-480.webp 480w, assets/img/lid-900.webp 900w, assets/img/lid-1600.webp 1600w" sizes="(max-width: 900px) 90vw, 42vw" width="1600" height="1349" alt="The smooth domed AeroSeal lid of the HALO One." loading="lazy" decoding="async">
+            <div class="details-gridlines" aria-hidden="true"></div>
+            <span class="details-fig">Fig. 02 / Lid assembly</span>
+            <div class="details-callout callout-a"><span></span> AeroSeal<small>360° pressure lock</small></div>
+            <div class="details-callout callout-b"><span></span> One turn<small>Click to seal</small></div>
+            <div class="details-ring" aria-hidden="true"></div>
+          </div>
+
+          <div class="details-content">
+            <dl class="detail-stats" data-reveal>
+              <div><dt>Capacity</dt><dd>1.8<sup>L</sup></dd></div>
+              <div><dt>Warm hold</dt><dd>8<sup>h</sup></dd></div>
+              <div><dt>Modular trays</dt><dd>6</dd></div>
+              <div><dt>Carry weight</dt><dd>1.2<sup>kg</sup></dd></div>
+            </dl>
+
+            <div class="accordion" data-reveal>
+              <article class="acc-item is-open">
+                <h3><button type="button" aria-expanded="true" aria-controls="acc-0"><span>Thermal core</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+                <div class="acc-panel" id="acc-0"><div class="acc-inner">
+                  <p>Dual heating and cooling elements hold any set point from 4°C to 70°C. A 10,000 mAh cell keeps the core stable for 8 hours warm or 12 hours cold; USB-C PD brings it back to full in about 3.5 hours.</p>
+                  <ul><li>±1.5°C precision</li><li>8h warm / 12h cold</li><li>USB-C 20W · airline-safe</li></ul>
+                </div></div>
+              </article>
+              <article class="acc-item">
+                <h3><button type="button" aria-expanded="false" aria-controls="acc-1"><span>Capacity &amp; layout</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+                <div class="acc-panel" id="acc-1"><div class="acc-inner">
+                  <p>1.8 litres across six nesting trays: one 450 ml main, two 300 ml sides, two 150 ml sauce wells, and a 250 ml cutlery channel. Run all six, or nest down to four for lighter days.</p>
+                  <ul><li>Six removable Tritan trays</li><li>Leakproof silicone gaskets</li><li>Fits a standard tote or backpack</li></ul>
+                </div></div>
+              </article>
+              <article class="acc-item">
+                <h3><button type="button" aria-expanded="false" aria-controls="acc-2"><span>Materials</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+                <div class="acc-panel" id="acc-2"><div class="acc-inner">
+                  <p>A recycled-aluminium shell with a soft-touch matte finish. Food-grade Tritan trays, LFGB silicone seals, and a stainless inner liner. BPA-free, phthalate-free, and taste-neutral.</p>
+                  <ul><li>Recycled aluminium shell</li><li>Food-grade Tritan &amp; silicone</li><li>Matte soft-touch exterior</li></ul>
+                </div></div>
+              </article>
+              <article class="acc-item">
+                <h3><button type="button" aria-expanded="false" aria-controls="acc-3"><span>Power &amp; app</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+                <div class="acc-panel" id="acc-3"><div class="acc-inner">
+                  <p>Bluetooth LE and Wi-Fi keep HALO in touch without draining the battery. Pair once for remote preheat, freshness countdowns, compartment maps, and seal or battery alerts.</p>
+                  <ul><li>iOS 17+ / Android 14+</li><li>Bluetooth LE + Wi-Fi</li><li>Over-the-air updates</li></ul>
+                </div></div>
+              </article>
+              <article class="acc-item">
+                <h3><button type="button" aria-expanded="false" aria-controls="acc-4"><span>Care</span><span class="acc-icon" aria-hidden="true"></span></button></h3>
+                <div class="acc-panel" id="acc-4"><div class="acc-inner">
+                  <p>Trays and lid gasket are top-rack dishwasher safe. The shell wipes clean and is IPX5 splash-resistant — do not submerge the thermal core. Backed by a two-year warranty.</p>
+                  <ul><li>Dishwasher-safe trays</li><li>IPX5 splash-resistant shell</li><li>Two-year warranty</li></ul>
+                </div></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto" aria-labelledby="manifesto-title">
+      <div class="manifesto-orbit" aria-hidden="true"></div>
+      <p class="eyebrow" data-reveal>Design principle / 01</p>
+      <h2 id="manifesto-title" data-reveal>Lunch is not a gap between things.<br>It's the part of the day that's <em>yours.</em></h2>
+      <p class="manifesto-sig" data-reveal><span></span> The HALO design team</p>
+    </section>
+
+    <!-- RESERVE -->
+    <section class="reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve-noise" aria-hidden="true"></div>
+      <div class="reserve-grid">
+        <div class="reserve-copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow-line dark" aria-hidden="true"></span> Early access / 01</p>
+          <h2 id="reserve-title" data-reveal>Be first<br><em>at the table.</em></h2>
+          <p class="reserve-lede" data-reveal>The first HALO run is small and deliberate. Reserve now with a fully refundable $25 deposit and choose your finish.</p>
+
+          <div class="finish-picker" data-reveal>
+            <span class="finish-label">Finish <strong id="finishName">Ivory</strong></span>
+            <div class="swatches" role="group" aria-label="Choose a finish">
+              <button class="swatch is-active" type="button" data-finish="Ivory" data-tint="ivory" aria-pressed="true" aria-label="Ivory finish"><span style="--swatch:#efebe0"></span></button>
+              <button class="swatch" type="button" data-finish="Sage" data-tint="sage" aria-pressed="false" aria-label="Sage finish"><span style="--swatch:#aeb59a"></span></button>
+              <button class="swatch" type="button" data-finish="Graphite" data-tint="graphite" aria-pressed="false" aria-label="Graphite finish"><span style="--swatch:#4b4d47"></span></button>
+            </div>
+          </div>
+
+          <form class="reserve-form" id="reserve-form" novalidate>
+            <div class="reserve-field">
+              <label for="email">Email address</label>
+              <div class="input-row">
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="form-note form-message">
+                <button class="btn btn-dark" type="submit">Reserve my HALO <span class="arrow" aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            <p class="form-note" id="form-note">$149 at launch · $25 fully refundable deposit · No charge today.</p>
+          </form>
+
+          <div class="reserve-success" id="reserve-success" hidden>
+            <span class="success-check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m4 10.5 3.6 3.5L16 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>You're on the list.</strong><p>We'll save you a seat — and a HALO in <span id="successFinish">Ivory</span>. Check your inbox for the details.</p></div>
+          </div>
+
+          <ul class="reserve-perks" data-reveal>
+            <li><span aria-hidden="true">✦</span> Ships spring 2027</li>
+            <li><span aria-hidden="true">✦</span> 2-year warranty</li>
+            <li><span aria-hidden="true">✦</span> 30-day returns</li>
+          </ul>
+        </div>
+
+        <div class="reserve-visual" data-reveal>
+          <div class="reserve-disc" aria-hidden="true"></div>
+          <div class="reserve-rings" aria-hidden="true"></div>
+          <div class="reserve-product tint-ivory" id="reserve-product">
+            <picture>
+              <source type="image/webp" srcset="assets/img/lunchbox-480.webp 480w, assets/img/lunchbox-900.webp 900w, assets/img/lunchbox-1600.webp 1600w" sizes="(max-width: 900px) 84vw, 38vw">
+              <img src="assets/img/lunchbox-1600.webp" width="1600" height="1349" alt="HALO One shown in the selected finish." loading="lazy" decoding="async">
+            </picture>
+          </div>
+
+          <div class="reserve-price">
+            <span>HALO One</span>
+            <strong><sup>$</sup>149</strong>
+            <small>USD / early access</small>
+          </div>
+
+          <svg class="roundel" viewBox="0 0 140 140" aria-hidden="true">
+            <defs><path id="roundelPath" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+            <text><textPath href="#roundelPath" startOffset="0">HALO ONE · SMART LUNCH SYSTEM · EST. 2026 · </textPath></text>
+            <circle cx="70" cy="70" r="7"></circle>
+          </svg>
+
+          <span class="reserve-caption">HALO One / <span id="reserveCaption">Ivory</span></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="HALO — back to top">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <circle cx="16" cy="16" r="12.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="16" cy="16" r="4.2" fill="currentColor"/>
+            <circle cx="26.5" cy="8.5" r="2.2" fill="#d9ff5a"/>
+            <path d="M3.4 22.4a12.5 12.5 0 0 0 7.2 6.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-word">HALO</span>
+        </a>
+        <p>A smart lunch system for<br>the hours in between.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer">
+        <div>
+          <p>Explore</p>
+          <a href="#system">System</a>
+          <a href="#climate">Climate</a>
+          <a href="#app">App</a>
+          <a href="#details">Details</a>
+          <a href="#reserve">Reserve</a>
+        </div>
+        <div>
+          <p>Follow</p>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer">Pinterest ↗</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Film ↗</a>
+        </div>
+        <div>
+          <p>Contact</p>
+          <a href="mailto:hello@halo.example">hello@halo.example</a>
+          <a href="mailto:press@halo.example">Press</a>
+          <a href="mailto:wholesale@halo.example">Wholesale</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-word" aria-hidden="true">HALO<span>.</span></div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> HALO. A concept product study.</p>
+      <p class="footer-note">HALO is a fictional product created for this design concept. Imagery is used for demonstration.</p>
+      <a href="#top" class="back-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

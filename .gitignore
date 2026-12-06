@@ -1,0 +1,13 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Playwright MCP session artifacts (machine-generated)
+.playwright-mcp/
+
+# Local preview screenshots (regenerate as needed)
+preview-desktop.png
+preview-mobile.png
+
+# Raw source images (only the optimized files in assets/img are used by the site)
+product-images/
