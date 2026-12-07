@@ -1193,7 +1193,7 @@ section[id] { scroll-margin-top: 100px; }
 
 .presets {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
   max-width: 480px;
   margin-top: 38px;
@@ -2505,6 +2505,15 @@ section[id] { scroll-margin-top: 100px; }
   transition: color 0.25s ease;
 }
 .footer-links a:hover { color: var(--cream); }
+.footer-loc {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lime);
+}
 
 .footer-word {
   max-width: var(--maxw);
@@ -2782,6 +2791,7 @@ section[id] { scroll-margin-top: 100px; }
   .dial-readouts small { display: none; }
   .phone { width: 256px; }
   .phone-screen { height: 518px; padding: 35px 14px 12px; }
+  .app-compartments { margin-top: 12px; }
   .float-card { display: none; }
   .app-visual { min-height: 560px; }
   .reserve { margin-inline: 8px; padding-inline: 18px; }

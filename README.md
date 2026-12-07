@@ -2,7 +2,7 @@
 
 **Your lunch, still perfect.**
 
-HALO is a temperature-controlled smart lunch system. Warm stays warm, cold stays cold, and lunch finally keeps up with your day. This repository is the marketing landing page for the concept — a single, fast, dependency-free page.
+HALO is a temperature-controlled smart lunch system with one removable stainless-steel tray and a thermal base that heats or cools. Set a temperature and your meal is ready when you are. This repository is the marketing landing page for the concept — a single, fast, dependency-free page.
 
 ### ▶ [Visit the live site](https://joon-ov.github.io/HALO/)
 
