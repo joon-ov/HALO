@@ -143,8 +143,8 @@
   const systemBadge = $('#system-badge');
 
   const systemContent = [
-    { caption: 'ClimateCore / Sealed', badge: '58°C', badgeSmall: 'Holding' },
-    { caption: 'FlexTrays / Open', badge: '6', badgeSmall: 'Trays' },
+    { caption: 'ThermoBase / Hold', badge: '58°C', badgeSmall: 'Holding' },
+    { caption: 'SteelTray / Removed', badge: '1', badgeSmall: 'Tray' },
     { caption: 'AeroSeal / Lid', badge: '360°', badgeSmall: 'Seal' }
   ];
 
@@ -205,7 +205,7 @@
     });
 
     const temperature = Number(button.dataset.temp);
-    const sweep = 22 + (temperature / 80) * 278;
+    const sweep = ((temperature - 4) / 71) * 300;
     const angle = 210 + sweep;
 
     if (dial) {
