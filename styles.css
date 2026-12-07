@@ -2505,6 +2505,15 @@ section[id] { scroll-margin-top: 100px; }
   transition: color 0.25s ease;
 }
 .footer-links a:hover { color: var(--cream); }
+.footer-loc {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lime);
+}
 
 .footer-word {
   max-width: var(--maxw);
